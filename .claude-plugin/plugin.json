@@ -1,0 +1,10 @@
+{
+  "name": "usage-band",
+  "version": "0.1.0",
+  "description": "Shows 5-hour and weekly plan usage above the prompt",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "LeonV1802"
+  },
+  "license": "MIT"
+}
