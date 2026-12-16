@@ -7,15 +7,19 @@ Shows your Claude plan usage above the prompt in Claude Code: the 5-hour window 
 At the prompt of a terminal session:
 
 ```
-/plugin install usage-band --marketplace LeonV1802/claude-usage-band
+/plugin marketplace add LeonV1802/claude-usage-band
+/plugin install usage-band@claude-usage-band
 ```
 
-Answer `y` to add the marketplace, then pick the user scope.
+Pick the user scope when asked.
 
 From a shell:
 
 ```
-claude plugin install usage-band --marketplace LeonV1802/claude-usage-band
+claude plugin marketplace add LeonV1802/claude-usage-band
+claude plugin install usage-band@claude-usage-band
 ```
+
+Then restart Claude: sessions that were already open don't pick up the plugin.
 
 Works in the Claude desktop app (Code tab). Needs a Claude subscription: usage figures appear after Claude's first reply.
